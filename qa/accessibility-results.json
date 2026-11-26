@@ -1,0 +1,161 @@
+{
+  "contrastPairs": [
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "255,255,255",
+      "ratio": 13.59,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "250,246,240",
+      "ratio": 12.62,
+      "minimum": 3
+    },
+    {
+      "foreground": "rgb(104, 103, 96)",
+      "background": "250,246,240",
+      "ratio": 5.28,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "238,226,211",
+      "ratio": 10.65,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "250,246,240",
+      "ratio": 12.62,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(104, 103, 96)",
+      "background": "248,247,244",
+      "ratio": 5.3,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "248,247,244",
+      "ratio": 12.69,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "248,247,244",
+      "ratio": 12.69,
+      "minimum": 3
+    },
+    {
+      "foreground": "rgb(230, 217, 201)",
+      "background": "57,43,36",
+      "ratio": 9.79,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(255, 255, 255)",
+      "background": "57,43,36",
+      "ratio": 13.59,
+      "minimum": 3
+    },
+    {
+      "foreground": "rgb(223, 205, 187)",
+      "background": "57,43,36",
+      "ratio": 8.79,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(104, 103, 96)",
+      "background": "255,255,255",
+      "ratio": 5.68,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "255,255,255",
+      "ratio": 13.59,
+      "minimum": 3
+    },
+    {
+      "foreground": "rgb(167, 101, 49)",
+      "background": "255,255,255",
+      "ratio": 4.62,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(87, 85, 79)",
+      "background": "242,240,235",
+      "ratio": 6.54,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(104, 103, 96)",
+      "background": "242,240,235",
+      "ratio": 4.99,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(33, 100, 67)",
+      "background": "255,255,255",
+      "ratio": 7.07,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(117, 107, 96)",
+      "background": "255,255,255",
+      "ratio": 5.21,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(255, 255, 255)",
+      "background": "57,43,36",
+      "ratio": 13.59,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "240,233,223",
+      "ratio": 11.28,
+      "minimum": 3
+    },
+    {
+      "foreground": "rgb(57, 43, 36)",
+      "background": "240,233,223",
+      "ratio": 11.28,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(105, 97, 87)",
+      "background": "240,233,223",
+      "ratio": 5.05,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "rgb(89, 86, 79)",
+      "background": "248,247,244",
+      "ratio": 6.83,
+      "minimum": 4.5
+    }
+  ],
+  "contrastFailures": [],
+  "unlabeledControls": [],
+  "h1Count": 1,
+  "landmarks": [
+    {
+      "tag": "main",
+      "count": 1
+    },
+    {
+      "tag": "nav",
+      "count": 1
+    },
+    {
+      "tag": "footer",
+      "count": 1
+    }
+  ],
+  "chartAlternatives": 5,
+  "reducedMotion": "none"
+}

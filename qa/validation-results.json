@@ -1,0 +1,221 @@
+[
+  {
+    "calculations": "passed",
+    "metrics": {
+      "total": 1166.26,
+      "conversationSpend": 1087.06,
+      "conversations": 140,
+      "visits": 207,
+      "impressions": 36463,
+      "reach": 15982,
+      "average": 7.764714285714286,
+      "frequency": 2.2815041922162433,
+      "cpm": 31.98475166607246,
+      "days": 30
+    }
+  },
+  {
+    "width": 360,
+    "viewport": 360,
+    "document": 360,
+    "canvases": [
+      {
+        "id": "investment-chart",
+        "width": 278,
+        "height": 220,
+        "actual": 278
+      },
+      {
+        "id": "conversations-chart",
+        "width": 278,
+        "height": 240,
+        "actual": 278
+      },
+      {
+        "id": "reach-chart",
+        "width": 278,
+        "height": 240,
+        "actual": 278
+      },
+      {
+        "id": "cost-chart",
+        "width": 278,
+        "height": 240,
+        "actual": 278
+      },
+      {
+        "id": "objective-chart",
+        "width": 270,
+        "height": 24,
+        "actual": 270
+      }
+    ],
+    "tableScroll": true
+  },
+  {
+    "width": 390,
+    "viewport": 390,
+    "document": 390,
+    "canvases": [
+      {
+        "id": "investment-chart",
+        "width": 300,
+        "height": 220,
+        "actual": 300
+      },
+      {
+        "id": "conversations-chart",
+        "width": 308,
+        "height": 240,
+        "actual": 308
+      },
+      {
+        "id": "reach-chart",
+        "width": 308,
+        "height": 240,
+        "actual": 308
+      },
+      {
+        "id": "cost-chart",
+        "width": 308,
+        "height": 240,
+        "actual": 308
+      },
+      {
+        "id": "objective-chart",
+        "width": 300,
+        "height": 24,
+        "actual": 300
+      }
+    ],
+    "tableScroll": true
+  },
+  {
+    "width": 768,
+    "viewport": 768,
+    "document": 768,
+    "canvases": [
+      {
+        "id": "investment-chart",
+        "width": 300,
+        "height": 230,
+        "actual": 300
+      },
+      {
+        "id": "conversations-chart",
+        "width": 310,
+        "height": 250,
+        "actual": 310
+      },
+      {
+        "id": "reach-chart",
+        "width": 310,
+        "height": 250,
+        "actual": 310
+      },
+      {
+        "id": "cost-chart",
+        "width": 310,
+        "height": 250,
+        "actual": 310
+      },
+      {
+        "id": "objective-chart",
+        "width": 298,
+        "height": 24,
+        "actual": 298
+      }
+    ],
+    "tableScroll": true
+  },
+  {
+    "width": 1366,
+    "viewport": 1366,
+    "document": 1366,
+    "canvases": [
+      {
+        "id": "investment-chart",
+        "width": 300,
+        "height": 230,
+        "actual": 300
+      },
+      {
+        "id": "conversations-chart",
+        "width": 469,
+        "height": 250,
+        "actual": 469
+      },
+      {
+        "id": "reach-chart",
+        "width": 469,
+        "height": 250,
+        "actual": 469
+      },
+      {
+        "id": "cost-chart",
+        "width": 469,
+        "height": 250,
+        "actual": 469
+      },
+      {
+        "id": "objective-chart",
+        "width": 390,
+        "height": 24,
+        "actual": 390
+      }
+    ],
+    "tableScroll": false
+  },
+  {
+    "width": 1920,
+    "viewport": 1920,
+    "document": 1920,
+    "canvases": [
+      {
+        "id": "investment-chart",
+        "width": 300,
+        "height": 250,
+        "actual": 300
+      },
+      {
+        "id": "conversations-chart",
+        "width": 550,
+        "height": 280,
+        "actual": 550
+      },
+      {
+        "id": "reach-chart",
+        "width": 550,
+        "height": 280,
+        "actual": 550
+      },
+      {
+        "id": "cost-chart",
+        "width": 550,
+        "height": 280,
+        "actual": 550
+      },
+      {
+        "id": "objective-chart",
+        "width": 468,
+        "height": 24,
+        "actual": 468
+      }
+    ],
+    "tableScroll": false
+  },
+  {
+    "tooltips": "5 pointer + keyboard passed",
+    "sorting": "4 columns + grouped results passed",
+    "filters": "passed",
+    "glossary": "keyboard passed",
+    "printButton": "passed",
+    "offline": "passed"
+  },
+  {
+    "animations": "final values passed",
+    "consoleErrors": [],
+    "externalRequests": [],
+    "printRestoration": "passed"
+  }
+]
