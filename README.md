@@ -26,6 +26,10 @@ As evidências estão em `qa/`: testes nas resoluções de 360, 390, 768, 1366 e
 
 Os scripts de QA utilizam Playwright do ambiente de desenvolvimento. Não são necessários para visualizar ou compartilhar o relatório.
 
+## Página inicial na Vercel
+
+O arquivo `vercel.json` direciona a URL `/` para o HTML do relatório, preservando o arquivo autossuficiente para compartilhamento. Quando o nome do HTML mudar, atualize também o campo `destination` dessa regra.
+
 ## Biblioteca
 
 Chart.js 4.4.8, sob licença MIT, preservada em `vendor/Chart.LICENSE.md` e no HTML final.
