@@ -1,16 +1,17 @@
 [
   {
     "calculations": "passed",
+    "source": "Print fornecido em 29/11/2026; período confirmado pelo usuário",
     "metrics": {
-      "total": 1166.26,
-      "conversationSpend": 1087.06,
-      "conversations": 140,
-      "visits": 207,
-      "impressions": 36463,
-      "reach": 15982,
-      "average": 7.764714285714286,
-      "frequency": 2.2815041922162433,
-      "cpm": 31.98475166607246,
+      "total": 1393.42,
+      "conversationSpend": 1287.04,
+      "conversations": 164,
+      "visits": 257,
+      "impressions": 42960,
+      "reach": 18987,
+      "average": 7.84780487804878,
+      "frequency": 2.2626007268130826,
+      "cpm": 32.4352886405959,
       "days": 30
     }
   },

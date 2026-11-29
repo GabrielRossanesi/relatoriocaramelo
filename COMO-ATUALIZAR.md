@@ -7,8 +7,8 @@ O arquivo `relatorio-caramelo-novembro-2026.html` é a entrega para a cliente. B
 1. Faça uma cópia do HTML e renomeie para o novo período.
 2. Abra a cópia em um editor de texto e procure `const REPORT_CONFIG =`. Altere apenas o objeto entre os comentários de início e fim da configuração.
 3. Atualize `client`, `period` e `uniqueReach`. Use datas no formato `AAAA-MM-DD`. O alcance geral deve vir da plataforma, com deduplicação; não some os alcances das campanhas.
-4. Atualize `campaigns`. Os investimentos e custos usam ponto decimal, sem `R$` e sem separador de milhar. Use `conversation` para conversas e `profile` para visitas ao perfil. `reportedCost` preserva o custo por resultado informado pela Meta. `active`, `status`, `ends` e `primary` controlam os estados e o destaque da campanha principal. Mantenha uma campanha principal de WhatsApp e uma campanha de visitas ao perfil nesta estrutura.
-5. Revise `analysis`, `highlights` e `nextSteps` conforme os dados do mês. O texto “Quase 16 mil”, as menções a três campanhas e as avaliações de melhor desempenho são específicos deste período e devem ser revisados. As recomendações são planejamento, não ações já executadas.
+4. Atualize `campaigns`. Os investimentos e custos usam ponto decimal, sem `R$` e sem separador de milhar. Use `conversation` para conversas e `profile` para visitas ao perfil. `reportedCost` preserva o custo por resultado informado pela Meta. `active`, `status`, `statusLabel`, `statusDetail`, `ends`, `ended` e `primary` controlam os estados e o destaque da campanha principal. Mantenha uma campanha principal de WhatsApp e uma campanha de visitas ao perfil nesta estrutura.
+5. Revise `analysis`, `highlights` e `nextSteps` conforme os dados do mês. As menções a três campanhas, as datas de encerramento e as avaliações de melhor desempenho são específicas deste período e devem ser revisadas. As recomendações são planejamento, não ações já executadas.
 6. Salve em UTF-8, reabra no navegador e confira os números, textos, filtros e impressão. A descrição do documento, o título da aba e as datas visíveis são atualizados pela configuração.
 
 Os marcadores `{days}`, `{client}`, `{investment}`, `{reach}`, `{conversations}`, `{visits}`, `{profileCost}`, `{primaryShare}` e `{costRange}` são substituídos pelos dados calculados. Eles podem ser usados nos textos configuráveis.
@@ -31,6 +31,6 @@ A impressão inclui todas as campanhas e abre o glossário. Ao fechar o diálogo
 
 Foram conferidos os cálculos, as cinco resoluções solicitadas (360, 390, 768, 1366 e 1920 px), os tooltips, a ordenação das quatro colunas, o agrupamento por tipo de resultado, os filtros, os accordions e a impressão A4. O teste com o navegador offline não registrou requisições de rede nem erros no console. Também foram conferidos contraste de texto, nomes de controles, alternativas tabulares dos gráficos e preferência por movimento reduzido. As evidências estão em `qa/`.
 
-A validação foi realizada no Microsoft Edge baseado em Chromium. Outros navegadores podem variar na paginação da impressão. Nenhum deploy foi realizado.
+A validação foi realizada no Microsoft Edge baseado em Chromium. Outros navegadores podem variar na paginação da impressão. A publicação na Vercel é acionada pelo push autorizado à branch `main`.
 
 Biblioteca: [Chart.js](https://www.chartjs.org/docs/latest/), com licença MIT preservada no HTML e em `vendor/Chart.LICENSE.md`.

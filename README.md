@@ -1,6 +1,6 @@
 # Relatório Caramelo
 
-Relatório interativo de desempenho de Meta Ads da Caramelo Recreação Infantil, referente a 27 de outubro a 25 de novembro de 2026.
+Relatório interativo de desempenho de Meta Ads da Caramelo Recreação Infantil, referente a 30 de outubro a 28 de novembro de 2026, atualizado em 29 de novembro de 2026.
 
 ## Visualizar
 

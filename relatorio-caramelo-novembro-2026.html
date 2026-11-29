@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="description" content="Relatório de desempenho de Meta Ads da Caramelo Recreação Infantil, de 27 de outubro a 25 de novembro de 2026.">
+<meta name="description" content="Relatório de desempenho de Meta Ads da Caramelo Recreação Infantil, de 30 de outubro a 28 de novembro de 2026.">
 <title>Caramelo | Relatório de desempenho digital</title>
 <style>
 :root{--caramel:#a76531;--brown:#392b24;--cream:#faf6f0;--paper:#fff;--ink:#392b24;--muted:#686760;--line:#e7e2da;--green:#216443;--sage:#6b8174;--sand:#bfa88b;--radius:8px;--sidebar:224px}
@@ -94,32 +94,32 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 /* CONFIGURAÇÃO DO RELATÓRIO: atualize apenas este objeto nos próximos meses. */
 const REPORT_CONFIG = {
   client: { name: 'Caramelo Recreação Infantil', short: 'Caramelo', subtitle: 'Recreação Infantil' },
-  period: { start: '2026-10-27', end: '2026-11-25', issued: '2026-11-26', label: 'Novembro de 2026' },
+  period: { start: '2026-10-30', end: '2026-11-28', issued: '2026-11-29', label: 'Novembro de 2026' },
   theme: { caramel: '#a76531', brown: '#392b24', cream: '#faf6f0', green: '#216443', reach: '#c99b6a', impressions: '#392b24' },
   // Alcance geral deduplicado informado pela plataforma. Nunca somar alcances das campanhas.
-  uniqueReach: 15982,
+  uniqueReach: 18987,
   campaigns: [
-    { id:'whatsapp', name:'Engajamento WhatsApp', short:'WhatsApp', active:true, status:'Ativa', objective:'Geração de conversas', resultType:'conversation', results:80, reportedCost:7.57, investment:605.79, impressions:19253, reach:9624, color:'#a76531', primary:true },
-    { id:'black-friday', name:'Black Friday', short:'Black Friday', active:true, status:'Ativa', objective:'Geração de conversas', resultType:'conversation', results:49, reportedCost:8.02, investment:392.83, impressions:8773, reach:4412, color:'#392b24', ends:'2026-11-28' },
-    { id:'instagram', name:'Seguidores Instagram', short:'Instagram', active:true, status:'Ativa', objective:'Visitas ao perfil do Instagram', resultType:'profile', results:207, reportedCost:0.38, investment:79.20, impressions:5726, reach:4248, color:'#6b8174' },
-    { id:'natal', name:'Natal WhatsApp', short:'Natal', active:false, status:'Conjunto de anúncios desativado', objective:'Geração de conversas', resultType:'conversation', results:11, reportedCost:8.04, investment:88.44, impressions:2711, reach:1661, color:'#bfa88b' }
+    { id:'whatsapp', name:'Engajamento WhatsApp', short:'WhatsApp', active:true, status:'Ativa', objective:'Geração de conversas', resultType:'conversation', results:101, reportedCost:7.28, investment:735.56, impressions:22688, reach:11153, color:'#a76531', primary:true },
+    { id:'black-friday', name:'Black Friday', short:'Black Friday', active:false, status:'Concluída', objective:'Geração de conversas', resultType:'conversation', results:52, reportedCost:8.90, investment:463.04, impressions:10341, reach:5165, color:'#392b24', ends:'2026-11-28', ended:true },
+    { id:'instagram', name:'Seguidores Instagram', short:'Instagram', active:true, status:'Ativa', objective:'Visitas ao perfil do Instagram', resultType:'profile', results:257, reportedCost:0.41, investment:106.38, impressions:7220, reach:5318, color:'#6b8174' },
+    { id:'natal', name:'Natal WhatsApp', short:'Natal', active:false, status:'Conjunto de anúncios desativado', statusLabel:'Desativado', statusDetail:'Conjunto de anúncios', objective:'Geração de conversas', resultType:'conversation', results:11, reportedCost:8.04, investment:88.44, impressions:2711, reach:1661, color:'#bfa88b' }
   ],
   analysis: [
     'Durante os últimos {days} dias, a estratégia de publicidade digital da {client} foi direcionada principalmente à geração de oportunidades comerciais por meio do WhatsApp, juntamente com ações de fortalecimento da presença digital no Instagram.',
     'Com um investimento total de {investment}, as campanhas alcançaram {reach} contas, geraram {conversations} conversas e proporcionaram {visits} visitas ao perfil comercial.',
-    'A campanha principal de WhatsApp apresentou o melhor desempenho em volume e custo por conversa, enquanto as campanhas sazonais contribuíram para diversificar as ofertas e ampliar as oportunidades de contato.',
-    'A proximidade entre os custos por conversa demonstra consistência na eficiência das campanhas quanto à geração de contatos, embora a qualidade comercial desses contatos ainda precise ser acompanhada.'
+    'A campanha principal de WhatsApp apresentou o melhor desempenho em volume e custo por conversa. A Black Friday foi concluída em 28 de novembro, e o conjunto de anúncios de Natal permanece desativado.',
+    'Os custos por conversa variaram de {costRange}. A campanha principal apresentou o menor custo, enquanto a Black Friday registrou o maior. A qualidade comercial dos contatos e a conversão em orçamentos e contratos ainda precisam ser acompanhadas.'
   ],
   highlights: [
     {value:'{conversations}',title:'conversas iniciadas',copy:'As campanhas direcionadas ao WhatsApp geraram oportunidades de contato com potenciais clientes.'},
-    {value:'Quase 16 mil',title:'contas alcançadas',copy:'As campanhas ampliaram a exposição da marca durante o período analisado.'},
+    {value:'{reach}',title:'contas alcançadas',copy:'As campanhas ampliaram a exposição da marca durante o período analisado.'},
     {value:'{profileCost}',title:'por visita ao Instagram',copy:'A campanha de Instagram apresentou um baixo custo por visita ao perfil comercial.'},
     {value:'{primaryShare}',title:'das conversas na campanha principal',copy:'A campanha contínua de WhatsApp apresentou o maior volume de conversas e o menor custo por conversa.'},
-    {value:'{costRange}',title:'Consistência nos custos de captação',copy:'Faixa de custo por conversa das três campanhas de WhatsApp.'}
+    {value:'{costRange}',title:'Custos de captação',copy:'Faixa de custo por conversa das três campanhas de WhatsApp. A campanha principal apresentou o menor custo.'}
   ],
   nextSteps: [
     'Manutenção da campanha principal de WhatsApp.',
-    'Redistribuição estratégica do orçamento após o encerramento da Black Friday.',
+    'Revisão e redistribuição do orçamento da Black Friday, concluída em 28 de novembro.',
     'Avaliação da reativação da campanha de Natal.',
     'Fortalecimento contínuo da presença digital no Instagram.',
     'Monitoramento da origem geográfica dos contatos.',
@@ -206,10 +206,10 @@ $('conversation-finding').innerHTML=`<strong>${percent(mainShare)} das conversas
 $('cost-finding').innerHTML=`Linha tracejada: média de <strong>${money(metrics.average)}</strong> por conversa. Apenas campanhas de WhatsApp.`;
 const replacements={days:integer(metrics.days),client:cfg.client.name,investment:money(total),reach:integer(cfg.uniqueReach),conversations:integer(conversations),visits:integer(visits)};
 const interpolate=s=>s.replace(/\{(\w+)\}/g,(_,key)=>replacements[key]??'{'+key+'}');
-$('analysis-copy').innerHTML=cfg.analysis.map(s=>'<p>'+escapeHTML(interpolate(s))+'</p>').join('');
 const profileCampaign=campaigns.find(c=>c.resultType==='profile');
 const costMin=Math.min(...contacts.map(c=>c.reportedCost)),costMax=Math.max(...contacts.map(c=>c.reportedCost));
 Object.assign(replacements,{profileCost:money(profileCampaign.reportedCost),primaryShare:percent(mainShare),costRange:money(costMin)+' a '+money(costMax)});
+$('analysis-copy').innerHTML=cfg.analysis.map(s=>'<p>'+escapeHTML(interpolate(s))+'</p>').join('');
 $('highlights').innerHTML=cfg.highlights.map(({value,title,copy})=>`<article class="highlight"><span class="highlight-number">${escapeHTML(interpolate(value))}</span><h3>${escapeHTML(interpolate(title))}</h3><p>${escapeHTML(interpolate(copy))}</p></article>`).join('');
 $('next-steps').innerHTML=cfg.nextSteps.map(s=>`<li><span class="recommendation-icon" aria-hidden="true"></span><span>${escapeHTML(s)}</span></li>`).join('');
 $('glossary-items').innerHTML=cfg.glossary.map(([term,def])=>`<details><summary>${escapeHTML(term)}</summary><p>${escapeHTML(def)}</p></details>`).join('');
@@ -220,7 +220,7 @@ let sortKey='investment',sortDirection=-1;
 function renderTable(){
  const filter=$('result-filter').value;
  const rows=campaigns.filter(c=>filter==='all'||c.resultType===filter).slice().sort((a,b)=>sortKey==='results'&&a.resultType!==b.resultType?(a.resultType==='conversation'?-1:1):sortDirection*(a[sortKey]-b[sortKey]));
- $('campaign-rows').innerHTML=rows.map(c=>`<tr class="${c.primary?'primary':''}" data-campaign="${escapeHTML(c.id)}"><td><span class="campaign-name">${escapeHTML(c.name)}</span>${c.primary?'<span class="campaign-detail">Campanha principal</span>':''}${c.ends?'<span class="campaign-detail">Encerramento previsto: '+shortDate(c.ends)+'</span>':''}</td><td><span class="status ${c.active?'':'inactive'}" title="${escapeHTML(c.status)}">${c.active?'Ativa':'Desativado'}</span>${c.active?'':'<span class="campaign-detail">Conjunto de anúncios</span>'}</td><td>${money(c.investment)}</td><td>${c.resultType==='conversation'?'Conversas':'Visitas ao perfil'}</td><td>${integer(c.results)}</td><td>${money(c.reportedCost)}</td><td>${integer(c.reach)}</td><td>${integer(c.impressions)}</td></tr>`).join('');
+ $('campaign-rows').innerHTML=rows.map(c=>`<tr class="${c.primary?'primary':''}" data-campaign="${escapeHTML(c.id)}"><td><span class="campaign-name">${escapeHTML(c.name)}</span>${c.primary?'<span class="campaign-detail">Campanha principal</span>':''}${c.ends?'<span class="campaign-detail">'+(c.ended?'Encerrada em: ':'Encerramento previsto: ')+shortDate(c.ends)+'</span>':''}</td><td><span class="status ${c.active?'':'inactive'}" title="${escapeHTML(c.status)}">${escapeHTML(c.statusLabel||c.status)}</span>${c.statusDetail?'<span class="campaign-detail">'+escapeHTML(c.statusDetail)+'</span>':''}</td><td>${money(c.investment)}</td><td>${c.resultType==='conversation'?'Conversas':'Visitas ao perfil'}</td><td>${integer(c.results)}</td><td>${money(c.reportedCost)}</td><td>${integer(c.reach)}</td><td>${integer(c.impressions)}</td></tr>`).join('');
  document.querySelectorAll('[data-sort-header]').forEach(th=>{const active=th.dataset.sortHeader===sortKey;th.setAttribute('aria-sort',active?(sortDirection===-1?'descending':'ascending'):'none');th.querySelector('.sort-symbol').textContent=active?(sortDirection===-1?'↓':'↑'):'↕';th.querySelector('button').setAttribute('aria-label','Ordenar por '+th.querySelector('button').childNodes[0].textContent+(active?(sortDirection===-1?', crescente':', decrescente'):''));});
  const labels={investment:'investimento',results:'resultados por tipo',reach:'alcance',impressions:'impressões'};
  $('table-live').textContent=rows.length+' campanhas. Ordenação por '+labels[sortKey]+', '+(sortDirection===-1?'decrescente.':'crescente.');

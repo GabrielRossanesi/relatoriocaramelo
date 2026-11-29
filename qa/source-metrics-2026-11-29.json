@@ -1,0 +1,11 @@
+{
+  "source": "Print do Gerenciador de Anúncios fornecido pelo usuário em 29/11/2026",
+  "period": { "start": "2026-10-30", "end": "2026-11-28", "confirmedByUser": true },
+  "totals": { "investment": 1393.42, "impressions": 42960, "uniqueReach": 18987 },
+  "campaigns": [
+    { "id": "whatsapp", "investment": 735.56, "results": 101, "reportedCost": 7.28, "impressions": 22688, "reach": 11153, "active": true, "status": "Ativa" },
+    { "id": "black-friday", "investment": 463.04, "results": 52, "reportedCost": 8.90, "impressions": 10341, "reach": 5165, "active": false, "status": "Concluída" },
+    { "id": "instagram", "investment": 106.38, "results": 257, "reportedCost": 0.41, "impressions": 7220, "reach": 5318, "active": true, "status": "Ativa" },
+    { "id": "natal", "investment": 88.44, "results": 11, "reportedCost": 8.04, "impressions": 2711, "reach": 1661, "active": false, "status": "Conjunto de anúncios desativado" }
+  ]
+}
